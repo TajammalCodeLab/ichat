@@ -11,3 +11,4 @@ xcschememanagement.plist
 build/
 DerivedData/
 
+node_modules
